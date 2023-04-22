@@ -59,7 +59,7 @@ We need a directory to work from, so let us create /opt/deploy, and give it to j
 * give it to jenkins: `chown jenkins:jenkins /opt/deploy
 That's it, now you are ready to connect jenkins with docker!
 ## Package War File
-* Create package job, named "package war" from github repo : https://github.com/sirokode/DevOpsClassCodes
-* Add a second job, called "dockerit" to depend on the previous "package war" job
-* This second job is a simple shell job. Give it the shell commands to execute. Please see the shell commands to be executed in "jenkins-docker.sh" file
+* Create package job, named "package" from github repo : https://github.com/sirokode/DevOpsClassCodes
+* Add a second job, called "dockerit" to depend on the previous "package" job
+* This second job is a simple shell job. Give it the shell commands to execute. Please see the shell commands to be executed in "jenkins-docker.sh" file. Make sure the shell commands follows what you have, for example, the workspace and job name is important. Also, your dockerhub and password will be different.
 * Test that the image is posted to your dockerhub account by runnign the package job
